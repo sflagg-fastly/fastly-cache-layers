@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Rust
+target/
+Cargo.lock
+
+# Fastly Compute build artifacts
+bin/
+pkg/
+.fastly/
+
+# Logs
+*.log

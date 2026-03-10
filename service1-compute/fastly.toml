@@ -1,0 +1,11 @@
+# This file describes a Fastly Compute package. To learn more visit:
+# https://www.fastly.com/documentation/reference/compute/fastly-toml
+
+authors = ["Shaun Flagg"]
+description = "Service 1 Compute demo that captures Service 2 cache headers"
+language = "rust"
+manifest_version = 3
+name = "Cache Layers Service 1"
+service_id = ""
+
+[local_server]
